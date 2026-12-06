@@ -1,0 +1,8 @@
+# The site lives in a subfolder of the repository, so point Netlify at it.
+# No build step is required: it is a static index.html plus one Netlify
+# Function. Netlify installs the function's dependency (@netlify/blobs)
+# automatically from the package.json in the base directory.
+[build]
+  base = "sawbak-site (4)"
+  publish = "."
+  functions = "netlify/functions"
